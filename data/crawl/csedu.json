@@ -2,7 +2,7 @@
   "id": "csedu",
   "edition": 2027,
   "url": "https://csedu.scitevents.org/",
-  "checked": "2026-11-09T14:01:04+00:00",
+  "checked": "2026-11-16T13:47:14+00:00",
   "call_url": {
     "url": "https://csedu.scitevents.org/CallForPapers.aspx",
     "status": 200
@@ -10,11 +10,11 @@
   "status": 200,
   "final_url": "https://csedu.scitevents.org/",
   "page_hashes": {
-    "https://csedu.scitevents.org/": "1fc83fb6af2e8be75af83632674400ca11df94df1ab6bb6f4811656a134333df",
-    "https://csedu.scitevents.org/CallForPapers.aspx": "317e967d0d83a46736131a600e432c35b39ebb69ff9551cf3c8681b37e3d7dfa"
+    "https://csedu.scitevents.org/": "c05755c3f34859433228539ff404a172cfe83a7be183f5ea148ada4383bf5c70",
+    "https://csedu.scitevents.org/CallForPapers.aspx": "8fd420024cd6a170869b6da08c44d742fc07b1b9fccf077f19aac18e928cb805"
   },
   "sha256_of": "date-lines-by-page",
-  "changed_on": "2026-11-09T14:01:04+00:00",
+  "changed_on": "2026-11-16T13:47:14+00:00",
   "first_seen": "2026-10-23T10:28:17+00:00",
   "candidates": [
     {
@@ -26,6 +26,11 @@
       "when": "2026-11-27",
       "keyword": "paper submission",
       "context": "ar Papers Paper Submission: December 21, 2026 Authors Notification: February 15, 2027 Camera Ready and Registration: March 1, 2027 Workshops Workshop Proposal: November 27, 2026 Paper Submission: February 16, 2027 Authors Notification: March 2, 2027 Camera Ready and Registration: March 10, 2027 Special Sessions Special Session Proposal"
+    },
+    {
+      "when": "2026-12-01",
+      "keyword": "paper submission",
+      "context": "IMPORTANT DATES Conference Date: 16 - 18 April, 2027 Regular Papers Paper Submission: December 1, 2026 (extended) (extended) Authors Notification: January 15, 2027 Camera Ready and Registration: January 27, 2027 Position Papers /Regular Papers Paper Submission:"
     },
     {
       "when": "2026-12-21",

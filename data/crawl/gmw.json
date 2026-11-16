@@ -2,26 +2,15 @@
   "id": "gmw",
   "edition": 2027,
   "url": "https://www.gmw-online.de/category/gmw-jahrestagungen/",
-  "checked": "2026-11-09T14:02:00+00:00",
+  "checked": "2026-11-16T13:47:39+00:00",
   "status": 200,
   "final_url": "https://www.gmw-online.de/category/gmw-jahrestagungen/",
   "page_hashes": {
-    "https://www.gmw-online.de/category/gmw-jahrestagungen/": "5eda8a83fc0adac0b4db02a2ba633f55823a97ced26cb9f007108d545b7c1b36"
+    "https://www.gmw-online.de/category/gmw-jahrestagungen/": "ea2292b05f6365ca803ba6878fe132fce043caff04d9fb48d4385254c27ee600"
   },
   "sha256_of": "date-lines-by-page",
-  "changed_on": "2026-11-02T13:39:05+00:00",
+  "changed_on": "2026-11-16T13:47:39+00:00",
   "first_seen": "2026-10-23T10:29:13+00:00",
-  "candidates": [
-    {
-      "when": "2026-11-13",
-      "keyword": "call",
-      "context": "en Transformation von Lehre und … Beitragsnavigation Ältere Beiträge Suchen nach: Neueste Beiträge European Open and Digital Learning Week (EODLW) 2026 von 09.-13.11.2026 Call for Papers: „Paradigmen im Umbruch?"
-    },
-    {
-      "when": "2026-11-15",
-      "keyword": "call",
-      "context": "Generative KI als epistemischer Akteur in der empirischen Sozial- und Bildungsforschung“ Call for Papers “Mediendidaktik im Zeitalter Künstlicher Intelligenz” (15.11.2026) Souverän vernetzt – Hochschulen im digitalen Wandel 8."
-    }
-  ],
+  "candidates": [],
   "language_hints": []
 }

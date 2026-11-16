@@ -2,7 +2,7 @@
   "id": "iticse",
   "edition": 2027,
   "url": "https://iticse.acm.org/2027/",
-  "checked": "2026-11-09T14:01:13+00:00",
+  "checked": "2026-11-16T13:47:23+00:00",
   "call_url": {
     "url": "https://iticse.acm.org/2027/call-for-papers/",
     "status": 200
@@ -21,9 +21,9 @@
   "probes": [
     {
       "url": "https://iticse.acm.org/2028/",
-      "status": 404,
+      "status": 200,
       "final_url": "https://iticse.acm.org/2028/",
-      "exists": false
+      "exists": true
     }
   ]
 }

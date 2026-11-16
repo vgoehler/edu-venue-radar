@@ -2,27 +2,25 @@
   "id": "delfi",
   "edition": 2027,
   "url": "https://delfi-tagung.de/2027/",
-  "checked": "2026-11-09T14:01:19+00:00",
-  "status": null,
-  "final_url": "https://delfi-tagung.de/2027/",
-  "error": "ConnectionError",
-  "sha256_of": "date-lines-by-page",
-  "page_hashes": {
-    "https://delfi-tagung.de/2027/": "5ed5d21976c9226382f16547133a11a2cf9310e9247d18d06052f953c04dad3c",
-    "https://delfi-tagung.de/2027/termine": "398b6e3eb2e90b1d683a6c47b0d6ebc71970a348dad5a2c79ed65d84abb7ba89"
+  "checked": "2026-11-16T13:47:28+00:00",
+  "deadlines_url": {
+    "url": "https://delfi-tagung.de/2027/termine",
+    "status": 200
   },
-  "changed_on": null,
+  "status": 200,
+  "final_url": "https://delfi-tagung.de/2027/",
+  "page_hashes": {
+    "https://delfi-tagung.de/2027/": "ced3bfcca776e512398d13fc82bbe3a521e36ecb195e4a1b8c9b0c3814bb613d",
+    "https://delfi-tagung.de/2027/termine": "32573510067f1342218d7623cef04de0162d05f8d65ab2cc2d719fbbc7c94d9c"
+  },
+  "sha256_of": "date-lines-by-page",
+  "changed_on": "2026-11-16T13:47:28+00:00",
   "first_seen": "2026-10-23T10:32:09+00:00",
   "candidates": [
     {
-      "when": "2027-03-03",
-      "keyword": "einreichung von workshops",
-      "context": "03.03.2027 Einreichung von Workshops / Tutorials"
-    },
-    {
       "when": "2027-04-07",
       "keyword": "einreichung von kurz",
-      "context": "07.04.2027 Einreichung von Kurz- und Langbeiträgen"
+      "context": "07.04.2027 Einreichung von Kurz-/Lang-/Praxisbeiträgen und Positionspapieren"
     },
     {
       "when": "2027-05-19",
@@ -30,9 +28,14 @@
       "context": "19.05.2027 Einreichung von Poster- und Demo-Beiträgen"
     },
     {
+      "when": "2027-03-03",
+      "keyword": "einreichung",
+      "context": "03.03.2027 Einreichung von Vorschlägen für Workshops / Tutorials"
+    },
+    {
       "when": "2027-04-01",
       "keyword": "einreichung",
-      "context": "01.04.2027 Einreichung von Abstracts für Kurz- und Langbeiträgen"
+      "context": "01.04.2027 Einreichung von Abstracts für Kurz-/Lang-/Praxisbeiträge und Positionspapiere"
     },
     {
       "when": "2027-06-01",
@@ -44,7 +47,7 @@
   "probes": [
     {
       "url": "https://delfi-tagung.de/2028/",
-      "status": null,
+      "status": 404,
       "final_url": "https://delfi-tagung.de/2028/",
       "exists": false
     }
