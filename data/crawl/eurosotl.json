@@ -2,14 +2,14 @@
   "id": "eurosotl",
   "edition": 2027,
   "url": "https://eurosotl.org/?p=2140",
-  "checked": "2026-11-16T13:47:21+00:00",
+  "checked": "2026-11-23T16:09:14+00:00",
   "status": 200,
   "final_url": "https://eurosotl.org/?p=2140",
   "page_hashes": {
-    "https://eurosotl.org/?p=2140": "c8c26337122882a7f62e62b596536188000facde3b7a800072499e31cea100c8"
+    "https://eurosotl.org/?p=2140": "0f2f80bb0954b70102616929def1823954005f33c43bc4184873b9618aef0fb3"
   },
   "sha256_of": "date-lines-by-page",
-  "changed_on": "2026-11-16T13:47:21+00:00",
+  "changed_on": "2026-11-23T16:09:14+00:00",
   "first_seen": "2026-10-23T19:45:10+00:00",
   "candidates": [],
   "language_hints": []

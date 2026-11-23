@@ -2,14 +2,14 @@
   "id": "uff",
   "edition": 2027,
   "url": "https://festival.hfd.digital",
-  "checked": "2026-11-16T13:47:31+00:00",
+  "checked": "2026-11-23T16:10:01+00:00",
   "status": 200,
   "final_url": "https://festival.hfd.digital/en/",
   "page_hashes": {
-    "https://festival.hfd.digital": "2afdf4a07a63b2f5640e1927864c07017c333139f4bd4f73546a4c153f7e7df6"
+    "https://festival.hfd.digital": "1fa4a693ca946c520eba98607f89aab9510ce953f6dc1f5d918b508e27cae401"
   },
   "sha256_of": "date-lines-by-page",
-  "changed_on": "2026-11-16T13:47:31+00:00",
+  "changed_on": "2026-11-23T16:10:01+00:00",
   "first_seen": "2026-10-23T10:29:06+00:00",
   "candidates": [
     {

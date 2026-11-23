@@ -2,14 +2,14 @@
   "id": "learntec",
   "edition": 2028,
   "url": "https://www.learntec.de/",
-  "checked": "2026-11-16T13:47:48+00:00",
+  "checked": "2026-11-23T16:10:21+00:00",
   "status": 200,
   "final_url": "https://www.learntec.de/de/",
   "page_hashes": {
-    "https://www.learntec.de/": "cda44f2c188087efe6a906914c3a645671c6f692bf131934ceb027a2be879dde"
+    "https://www.learntec.de/": "0c9681cd43ec85d722edb7a23d5ad482bc2aa90c4c9bca76f25bedb0c099ba83"
   },
   "sha256_of": "date-lines-by-page",
-  "changed_on": "2026-11-16T13:47:48+00:00",
+  "changed_on": "2026-11-23T16:10:21+00:00",
   "first_seen": "2026-10-23T10:29:21+00:00",
   "candidates": [],
   "language_hints": []
