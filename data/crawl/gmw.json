@@ -2,14 +2,14 @@
   "id": "gmw",
   "edition": 2027,
   "url": "https://www.gmw-online.de/category/gmw-jahrestagungen/",
-  "checked": "2026-11-23T16:10:11+00:00",
+  "checked": "2026-11-30T17:06:29+00:00",
   "status": 200,
   "final_url": "https://www.gmw-online.de/category/gmw-jahrestagungen/",
   "page_hashes": {
-    "https://www.gmw-online.de/category/gmw-jahrestagungen/": "da2b5e2071cfa09fc69c4e136c57ae6370267a8ca95d51d8e2f56bb12af8b020"
+    "https://www.gmw-online.de/category/gmw-jahrestagungen/": "6a60a57dacc62d655e97751f2aaf4c624c0ec35d4c765401695345bf6d835d69"
   },
   "sha256_of": "date-lines-by-page",
-  "changed_on": "2026-11-23T16:10:11+00:00",
+  "changed_on": "2026-11-30T17:06:29+00:00",
   "first_seen": "2026-10-23T10:29:13+00:00",
   "candidates": [],
   "language_hints": []

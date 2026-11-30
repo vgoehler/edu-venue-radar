@@ -1,27 +1,18 @@
 {
   "id": "csedu",
-  "edition": 2027,
+  "edition": 2028,
   "url": "https://csedu.scitevents.org/",
-  "checked": "2026-11-23T16:09:06+00:00",
-  "call_url": {
-    "url": "https://csedu.scitevents.org/CallForPapers.aspx",
-    "status": 200
-  },
+  "checked": "2026-11-30T17:06:07+00:00",
   "status": 200,
   "final_url": "https://csedu.scitevents.org/",
   "page_hashes": {
-    "https://csedu.scitevents.org/": "0d43776bd60afaefca45a39575d8523a97d1d2d78386e9ec836585dd0c98bc21",
+    "https://csedu.scitevents.org/": "23279ba490c4480d1d7cc9f9df69c78971d7a9ffabea3e43c58cee63852c16b6",
     "https://csedu.scitevents.org/CallForPapers.aspx": "8fd420024cd6a170869b6da08c44d742fc07b1b9fccf077f19aac18e928cb805"
   },
   "sha256_of": "date-lines-by-page",
-  "changed_on": "2026-11-23T16:09:06+00:00",
+  "changed_on": "2026-11-30T17:06:07+00:00",
   "first_seen": "2026-10-23T10:28:17+00:00",
   "candidates": [
-    {
-      "when": "2026-11-27",
-      "keyword": "paper submission",
-      "context": "ar Papers Paper Submission: December 21, 2026 Authors Notification: February 15, 2027 Camera Ready and Registration: March 1, 2027 Workshops Workshop Proposal: November 27, 2026 Paper Submission: February 16, 2027 Authors Notification: March 2, 2027 Camera Ready and Registration: March 10, 2027 Special Sessions Special Session Proposal"
-    },
     {
       "when": "2026-12-01",
       "keyword": "paper submission",
@@ -31,21 +22,9 @@
       "when": "2026-12-21",
       "keyword": "paper submission",
       "context": "Upcoming Submission Deadlines Regular Paper Submission Extension: December 1, 2026 Position/Regular Paper Submission: December 21, 2026 (See Important Dates for more information) CSEDU, the International Conference on Computer Supported Education, is a yearly meeting place for presenting and di"
-    },
-    {
-      "when": "2027-02-16",
-      "keyword": "paper submission",
-      "context": "21, 2026 Authors Notification: February 15, 2027 Camera Ready and Registration: March 1, 2027 Workshops Workshop Proposal: November 27, 2026 Paper Submission: February 16, 2027 Authors Notification: March 2, 2027 Camera Ready and Registration: March 10, 2027 Special Sessions Special Session Proposal: November 27, 2026 Paper Submission"
     }
   ],
   "language_hints": [
-    {
-      "kind": "statement",
-      "phrase": "submit a paper in English",
-      "languages": [
-        "en"
-      ]
-    },
     {
       "kind": "publisher",
       "phrase": "SCITEPRESS",

@@ -2,14 +2,14 @@
   "id": "turn",
   "edition": 2027,
   "url": "https://sessionize.com/turn-conference-26",
-  "checked": "2026-11-23T16:10:04+00:00",
+  "checked": "2026-11-30T17:06:22+00:00",
   "status": 200,
   "final_url": "https://sessionize.com/turn-conference-26",
   "page_hashes": {
-    "https://sessionize.com/turn-conference-26": "492edd92eab3b78fc01009630fa044268bdf5e871231d789b83a99905f321724"
+    "https://sessionize.com/turn-conference-26": "53b7ab9745f3e23060ae8eb3f3f5fc3b77f004e9046cb38bcfcaf25812058d4f"
   },
   "sha256_of": "date-lines-by-page",
-  "changed_on": "2026-11-23T16:10:04+00:00",
+  "changed_on": "2026-11-30T17:06:22+00:00",
   "first_seen": "2026-10-23T10:29:08+00:00",
   "candidates": [],
   "language_hints": [],
