@@ -22,7 +22,7 @@ pytest = ">=9.0.3"
 pytest-cov = "^6.0"
 ruff = "^0.12"
 mypy = "^2.4.0"
-types-requests = "^2.33.0.20261006"
+types-requests = "^2.33.0.20261030"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
