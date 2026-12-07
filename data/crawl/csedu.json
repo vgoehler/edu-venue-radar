@@ -2,26 +2,26 @@
   "id": "csedu",
   "edition": 2028,
   "url": "https://csedu.scitevents.org/",
-  "checked": "2026-11-30T17:06:07+00:00",
+  "checked": "2026-12-07T17:13:50+00:00",
   "status": 200,
   "final_url": "https://csedu.scitevents.org/",
   "page_hashes": {
-    "https://csedu.scitevents.org/": "23279ba490c4480d1d7cc9f9df69c78971d7a9ffabea3e43c58cee63852c16b6",
+    "https://csedu.scitevents.org/": "f4e1b9c8eefefa7b41978c72d011069c3ac8fae12aaf7ad5a3d5d49e5bb795e3",
     "https://csedu.scitevents.org/CallForPapers.aspx": "8fd420024cd6a170869b6da08c44d742fc07b1b9fccf077f19aac18e928cb805"
   },
   "sha256_of": "date-lines-by-page",
-  "changed_on": "2026-11-30T17:06:07+00:00",
+  "changed_on": "2026-12-07T17:13:50+00:00",
   "first_seen": "2026-10-23T10:28:17+00:00",
   "candidates": [
     {
-      "when": "2026-12-01",
-      "keyword": "paper submission",
-      "context": "Upcoming Submission Deadlines Regular Paper Submission Extension: December 1, 2026 Position/Regular Paper Submission: December 21, 2026 (See Important Dates for more information) CSEDU, the International Conference on Computer Supported Educa"
-    },
-    {
       "when": "2026-12-21",
       "keyword": "paper submission",
-      "context": "Upcoming Submission Deadlines Regular Paper Submission Extension: December 1, 2026 Position/Regular Paper Submission: December 21, 2026 (See Important Dates for more information) CSEDU, the International Conference on Computer Supported Education, is a yearly meeting place for presenting and di"
+      "context": "Upcoming Submission Deadlines Position/Regular Paper Submission: December 21, 2026 Special Session Paper Submission: February 16, 2027 Workshop Paper Submission: February 16, 2027 Abstracts Track Submission: February 16, 2027 (See Important D"
+    },
+    {
+      "when": "2027-02-16",
+      "keyword": "paper submission",
+      "context": "Upcoming Submission Deadlines Position/Regular Paper Submission: December 21, 2026 Special Session Paper Submission: February 16, 2027 Workshop Paper Submission: February 16, 2027 Abstracts Track Submission: February 16, 2027 (See Important Dates for more information) CSEDU, the International"
     }
   ],
   "language_hints": [
