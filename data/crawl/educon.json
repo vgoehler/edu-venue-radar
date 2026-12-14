@@ -1,31 +1,32 @@
 {
   "id": "educon",
-  "edition": 2027,
+  "edition": 2028,
   "url": "https://educon-conference.org/2027",
-  "checked": "2026-12-07T17:13:53+00:00",
-  "call_url": {
-    "url": "https://educon-conference.org/2027/authors/call-for-papers",
-    "status": 200
-  },
+  "checked": "2026-12-14T22:54:32+00:00",
   "status": 200,
   "final_url": "https://educon-conference.org/2027",
   "page_hashes": {
-    "https://educon-conference.org/2027": "42bb0c489aff088a2e6b5f398e572936ea770feebf7555e498dffdae29489327",
+    "https://educon-conference.org/2027": "5ee1032d5397e903d383776cd99681de16190db6839a656539c9e48cef6e5c55",
     "https://educon-conference.org/2027/authors/call-for-papers": "e686a5cdc11f90cc234e73c253ad0f85dd88ce9fd78e4c82189030fce0ecf5e0"
   },
   "sha256_of": "date-lines-by-page",
-  "changed_on": "2026-11-16T13:47:19+00:00",
+  "changed_on": "2026-12-14T22:54:32+00:00",
   "first_seen": "2026-10-23T10:28:19+00:00",
   "candidates": [
     {
-      "when": "2026-12-07",
+      "when": "2026-12-14",
       "keyword": "abstract",
-      "context": "6 Alternative Session Proposal Notification (Special Session) Oct 30, 2026 Abstract Submission Deadline (all paper formats) Nov 06, 2026 Abstract Notifications Dec 07, 2026 Preliminary Paper Submission Deadline Dec 07, 2026 Submission of full proposals for Workshops and Panels Jan 11, 2027 Paper Decision Notifications Feb 15, 2027"
+      "context": "6 Alternative Session Proposal Notification (Special Session) Oct 30, 2026 Abstract Submission Deadline (all paper formats) Nov 06, 2026 Abstract Notifications Dec 14, 2026 Preliminary Paper Submission Deadline Dec 14, 2026 Submission of Full Proposals for Accepted Workshops and Panels Jan 19, 2027 Paper Decision Notifications Feb"
     },
     {
       "when": "2027-04-05",
       "keyword": "deadline",
-      "context": "els Jan 11, 2027 Paper Decision Notifications Feb 15, 2027 Final Camera-Ready Manuscript Deadline, Author Registration Deadline, Advanced Registration Deadline Apr 05, 2027 — Apr 09, 2027 EDUCON 2027 Conference About IEEE EDUCON 2027 The IEEE Global Engineering Education Conference (EDUCON) is one of the flagship conferences of th"
+      "context": "els Jan 19, 2027 Paper Decision Notifications Feb 15, 2027 Final Camera-Ready Manuscript Deadline, Author Registration Deadline, Advanced Registration Deadline Apr 05, 2027 — Apr 09, 2027 EDUCON 2027 Conference About IEEE EDUCON 2027 The IEEE Global Engineering Education Conference (EDUCON) is one of the flagship conferences of th"
+    },
+    {
+      "when": "2027-04-09",
+      "keyword": "deadline",
+      "context": "7 Paper Decision Notifications Feb 15, 2027 Final Camera-Ready Manuscript Deadline, Author Registration Deadline, Advanced Registration Deadline Apr 05, 2027 — Apr 09, 2027 EDUCON 2027 Conference About IEEE EDUCON 2027 The IEEE Global Engineering Education Conference (EDUCON) is one of the flagship conferences of the IEEE Educatio"
     }
   ],
   "language_hints": [
@@ -42,6 +43,12 @@
       "url": "https://educon-conference.org/2028",
       "status": 404,
       "final_url": "https://educon-conference.org/2028",
+      "exists": false
+    },
+    {
+      "url": "https://educon-conference.org/2029",
+      "status": 404,
+      "final_url": "https://educon-conference.org/2029",
       "exists": false
     }
   ]
