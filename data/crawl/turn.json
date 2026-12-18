@@ -1,17 +1,28 @@
 {
   "id": "turn",
   "edition": 2027,
-  "url": "https://sessionize.com/turn-conference-26",
-  "checked": "2026-12-14T22:54:44+00:00",
+  "url": "https://www.turn-conference.org/",
+  "checked": "2026-12-18T09:49:09+00:00",
   "status": 200,
-  "final_url": "https://sessionize.com/turn-conference-26",
+  "final_url": "https://turn-conference.org/",
   "page_hashes": {
-    "https://sessionize.com/turn-conference-26": "ebe79936a46cbe57da91eb8852f19a12ac599306afe099bc5337f81475445b23"
+    "https://www.turn-conference.org/": "fcae266223d19ad72ffea35a8287e8231fc078826267b6f954f78c06d1427a34"
   },
   "sha256_of": "date-lines-by-page",
-  "changed_on": "2026-12-14T22:54:44+00:00",
-  "first_seen": "2026-10-23T10:29:08+00:00",
-  "candidates": [],
+  "changed_on": null,
+  "first_seen": "2026-12-18T09:49:09+00:00",
+  "candidates": [
+    {
+      "when": "2027-02-01",
+      "keyword": "call for participation",
+      "context": "Meilensteine bis zur TURN27 1. Februar 2027 Veröffentlichung des Call for Participation 21."
+    },
+    {
+      "when": "2027-03-21",
+      "keyword": "call for participation",
+      "context": "Februar 2027 Veröffentlichung des Call for Participation 21. März 2027 Schließung des Calls Ende Mai 2027 Rückmeldung an die Beitragenden tba Anmeldestart für die Teilnahme an der TURN 2027 & Veröffentlichung des vorläufigen Progr"
+    }
+  ],
   "language_hints": [],
   "probes": [
     {

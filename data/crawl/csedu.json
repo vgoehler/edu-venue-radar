@@ -2,15 +2,15 @@
   "id": "csedu",
   "edition": 2028,
   "url": "https://csedu.scitevents.org/",
-  "checked": "2026-12-14T22:54:30+00:00",
+  "checked": "2026-12-18T09:48:50+00:00",
   "status": 200,
   "final_url": "https://csedu.scitevents.org/",
   "page_hashes": {
-    "https://csedu.scitevents.org/": "f4e1b9c8eefefa7b41978c72d011069c3ac8fae12aaf7ad5a3d5d49e5bb795e3",
+    "https://csedu.scitevents.org/": "06c6477ea49e812f3c3e55b99b9b34c785b2435fa6c661014e6693b04121f13d",
     "https://csedu.scitevents.org/CallForPapers.aspx": "8fd420024cd6a170869b6da08c44d742fc07b1b9fccf077f19aac18e928cb805"
   },
   "sha256_of": "date-lines-by-page",
-  "changed_on": "2026-12-07T17:13:50+00:00",
+  "changed_on": "2026-12-18T09:48:50+00:00",
   "first_seen": "2026-10-23T10:28:17+00:00",
   "candidates": [
     {

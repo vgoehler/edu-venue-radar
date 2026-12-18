@@ -1,0 +1,40 @@
+{
+  "id": "informatik",
+  "edition": 2027,
+  "url": "https://informatik2027.gi.de/",
+  "checked": "2026-12-18T09:49:05+00:00",
+  "call_url": {
+    "url": "https://informatik2027.gi.de/call-for-participation",
+    "status": 200
+  },
+  "status": 200,
+  "final_url": "https://informatik2027.gi.de/",
+  "page_hashes": {
+    "https://informatik2027.gi.de/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "https://informatik2027.gi.de/call-for-participation": "d5ff5f937ffe4b3d88214ce24e5247fd79540992f758e78aa9e4525c7f396d7c"
+  },
+  "sha256_of": "date-lines-by-page",
+  "changed_on": null,
+  "first_seen": "2026-12-18T09:49:05+00:00",
+  "candidates": [
+    {
+      "when": "2027-01-15",
+      "keyword": "call for participation",
+      "context": "Wichtige Informationen Die Deadline für den Call for Participation ist am 15.12.2026 NEU: 15.01.2027 23:59 Uhr."
+    },
+    {
+      "when": "2027-01-29",
+      "keyword": "benachrichtigt",
+      "context": "Alle angenommenen Workshops werden am 29.01.2027 über ihre Zulassung benachrichtigt."
+    }
+  ],
+  "language_hints": [],
+  "probes": [
+    {
+      "url": "https://informatik2028.gi.de/",
+      "status": null,
+      "final_url": "https://informatik2028.gi.de/",
+      "exists": false
+    }
+  ]
+}

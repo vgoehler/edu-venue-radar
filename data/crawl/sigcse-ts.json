@@ -2,7 +2,7 @@
   "id": "sigcse-ts",
   "edition": 2028,
   "url": "https://2027.sigcse-ts.acm.org/",
-  "checked": "2026-12-14T22:55:08+00:00",
+  "checked": "2026-12-18T09:49:37+00:00",
   "status": 200,
   "final_url": "https://2027.sigcse-ts.acm.org/",
   "page_hashes": {
@@ -16,15 +16,15 @@
   "probes": [
     {
       "url": "https://sigcse-ts.acm.org/2028/",
-      "status": 200,
+      "status": 404,
       "final_url": "https://sigcse-ts.acm.org/2028/",
-      "exists": true
+      "exists": false
     },
     {
       "url": "https://sigcse-ts.acm.org/2029/",
-      "status": 200,
+      "status": 404,
       "final_url": "https://sigcse-ts.acm.org/2029/",
-      "exists": true
+      "exists": false
     }
   ]
 }

@@ -1,16 +1,27 @@
 {
   "id": "eurosotl",
   "edition": 2027,
-  "url": "https://eurosotl.org/?p=2140",
-  "checked": "2026-12-14T22:54:34+00:00",
+  "url": "https://eurosotl.org/?page_id=2101",
+  "checked": "2026-12-18T09:48:54+00:00",
+  "call_url": {
+    "url": "https://www.eurosotl2027.co.uk/the-call",
+    "status": 200
+  },
   "status": 200,
-  "final_url": "https://eurosotl.org/?p=2140",
+  "final_url": "https://eurosotl.org/?page_id=2101",
   "page_hashes": {
-    "https://eurosotl.org/?p=2140": "64f8893bf8b52f0ae5d7cba5709d3d2c4b8ae164757ea49960206492f210c4f2"
+    "https://eurosotl.org/?page_id=2101": "0681756af1abc2fffbd2dc3575eba9aa3656e0f6bc3b01e0e416c761567da624",
+    "https://www.eurosotl2027.co.uk/the-call": "db2900a0cdb8386afce7bf9678e7c1f68e16c1677d24e74d82ef096bd8762be6"
   },
   "sha256_of": "date-lines-by-page",
-  "changed_on": "2026-12-14T22:54:34+00:00",
-  "first_seen": "2026-10-23T19:45:10+00:00",
-  "candidates": [],
+  "changed_on": null,
+  "first_seen": "2026-12-18T09:48:54+00:00",
+  "candidates": [
+    {
+      "when": "2027-01-07",
+      "keyword": "deadline",
+      "context": "nd Academic Support Sustainability, Leadership and the Future of Higher Education Call for Papers and Participation Submission : Now Open Submission deadline : 7th January 2027 Indicative notification of outcomes : 1st March 2027 at the latest Link to the call: https://www.eurosotl2027.co.uk/the-call Ways to Participate Paper Presenta"
+    }
+  ],
   "language_hints": []
 }

@@ -2,7 +2,7 @@
   "id": "educon",
   "edition": 2028,
   "url": "https://educon-conference.org/2027",
-  "checked": "2026-12-14T22:54:32+00:00",
+  "checked": "2026-12-18T09:48:53+00:00",
   "status": 200,
   "final_url": "https://educon-conference.org/2027",
   "page_hashes": {
@@ -13,11 +13,6 @@
   "changed_on": "2026-12-14T22:54:32+00:00",
   "first_seen": "2026-10-23T10:28:19+00:00",
   "candidates": [
-    {
-      "when": "2026-12-14",
-      "keyword": "abstract",
-      "context": "6 Alternative Session Proposal Notification (Special Session) Oct 30, 2026 Abstract Submission Deadline (all paper formats) Nov 06, 2026 Abstract Notifications Dec 14, 2026 Preliminary Paper Submission Deadline Dec 14, 2026 Submission of Full Proposals for Accepted Workshops and Panels Jan 19, 2027 Paper Decision Notifications Feb"
-    },
     {
       "when": "2027-04-05",
       "keyword": "deadline",
