@@ -41,6 +41,7 @@ jobs:
     timeout-minutes: 45
     permissions:
       contents: write
+      issues: write
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4.4.0
         with:
@@ -53,7 +54,12 @@ jobs:
       # A failing ranking portal must not stop the crawl.
       - run: poetry run edu-venue-radar --root . icore || echo "ICORE lookup failed, keeping the last ranks"
         if: github.event_name != 'push'
+      # Keep the last run's records, so the report can tell what is new.
+      - run: cp -r data/crawl "$RUNNER_TEMP/crawl-before"
+        if: github.event_name != 'push'
       - run: poetry run edu-venue-radar --root . crawl
+        if: github.event_name != 'push'
+      - run: poetry run edu-venue-radar --root . report --before "$RUNNER_TEMP/crawl-before" --out "$RUNNER_TEMP/report.md"
         if: github.event_name != 'push'
       - run: poetry run edu-venue-radar --root . build
       - name: commit
@@ -67,3 +73,21 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "weekly crawl $(date -u +%F)"
           git push "https://x-access-token:${TOKEN}@github.com/${REPO}.git" HEAD:main
+      # One open issue collects the hints: a new one when none is open, else a comment on it.
+      # Closing the issue means everything in it has been checked. Assigning it to the owner
+      # sends the notification even to someone who does not watch the repository.
+      - name: report as issue
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          [ -s "$RUNNER_TEMP/report.md" ] || exit 0
+          gh label create crawl-report --color c5def5 --description "weekly crawl hints to check" --force
+          open=$(gh issue list --label crawl-report --state open --json number --jq '.[0].number // empty')
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --body-file "$RUNNER_TEMP/report.md"
+          else
+            gh issue create --title "Crawl hints to check" --label crawl-report --assignee "$OWNER" --body-file "$RUNNER_TEMP/report.md"
+          fi

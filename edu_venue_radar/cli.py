@@ -1,4 +1,4 @@
-"""Command line: crawl pages, look up ranks, build the page, roll the registry forward."""
+"""Command line: crawl pages, report what is new, look up ranks, build the page, roll the registry forward."""
 
 import argparse
 from collections.abc import Callable
@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 
-from . import crawl, icore, registry, site
+from . import crawl, icore, registry, report, site
 from .schema import RegistryData
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -50,6 +50,16 @@ def cmd_crawl(args: argparse.Namespace, reg: RegistryData, paths: Paths) -> int:
     return 0
 
 
+def cmd_report(args: argparse.Namespace, reg: RegistryData, paths: Paths) -> int:
+    text = report.render(report.findings(reg, args.before, paths.crawl_dir), args.today)
+    if args.out:
+        if text:
+            args.out.write_text(text)
+    else:
+        print(text, end="")
+    return 0
+
+
 def cmd_icore(args: argparse.Namespace, reg: RegistryData, paths: Paths) -> int:
     ranks = icore.update(reg, paths.icore_file, args.today)
     for sid, hit in ranks["ranks"].items():
@@ -78,6 +88,7 @@ COMMANDS: dict[str, Callable[[argparse.Namespace, RegistryData, Paths], int]] = 
     "check": cmd_check,
     "list": cmd_list,
     "crawl": cmd_crawl,
+    "report": cmd_report,
     "icore": cmd_icore,
     "build": cmd_build,
     "update": cmd_update,
@@ -94,6 +105,9 @@ def parser() -> argparse.ArgumentParser:
     sub.add_parser("check", help="report typos and invalid values in registry.yaml (exit 1 if any)")
     c = sub.add_parser("crawl", help="fetch the pages and record changes and candidate deadlines")
     c.add_argument("ids", nargs="*", help="only these series")
+    rep = sub.add_parser("report", help="list what the crawl found that is new since an earlier copy of data/crawl")
+    rep.add_argument("--before", type=Path, required=True, help="copy of data/crawl from before the crawl")
+    rep.add_argument("--out", type=Path, help="write the report here, and only when there is something to report")
     sub.add_parser("icore", help="look up the ICORE ranks")
     sub.add_parser("build", help="write docs/index.html")
     sub.add_parser("update", help="crawl, then build (the weekly job)")
