@@ -3,7 +3,7 @@
 The report compares each series' crawl record with the one from the run before and lists
 only what is new: a page whose dates changed, a date near the call keywords that is neither
 in the last run nor a confirmed deadline, an edition page that went online, a page that
-stopped answering. It never edits the registry; it says where to look.
+stopped answering or was not crawled at all. It never edits the registry; it says where to look.
 """
 
 import json
@@ -33,8 +33,11 @@ def _load(path: Path) -> CrawlRecord | None:
 
 
 def _quoted(text: str) -> str:
-    """Page text as inline code, so nothing on a crawled page turns into a mention or a link."""
-    text = text.replace("`", "'").strip()
+    """Page text as inline code, so nothing on a crawled page turns into a mention or a link.
+
+    Whitespace is collapsed here as well: a blank line would end the code span.
+    """
+    text = " ".join(text.replace("`", "'").split())
     if len(text) > MAX_CONTEXT:
         text = text[: MAX_CONTEXT - 1] + "…"
     return f"`{text}`"
@@ -50,6 +53,57 @@ def confirmed_deadlines(series: SeriesData) -> set[str]:
     return found
 
 
+def _page_changed(before: CrawlRecord, after: CrawlRecord) -> bool:
+    changed = after.get("changed_on")
+    return bool(changed) and changed != before.get("changed_on")
+
+
+def _new_dates(series: SeriesData, before: CrawlRecord, after: CrawlRecord) -> list[str]:
+    """Dates that were not among last run's candidates and are not confirmed yet.
+
+    Only when the dates on the page changed: the crawl keeps a few candidates, so when one
+    of them passes, the next one moves up without anything new on the page.
+    """
+    if not _page_changed(before, after):
+        return []
+    known = {c["when"] for c in before.get("candidates", [])} | confirmed_deadlines(series)
+    return [
+        f"new date {c['when']} near \"{c['keyword']}\": {_quoted(c['context'])}"
+        for c in after.get("candidates", [])
+        if c["when"] not in known
+    ]
+
+
+def _new_editions(before: CrawlRecord, after: CrawlRecord) -> list[str]:
+    was_online = {p["url"] for p in before.get("probes", []) if p["exists"]}
+    return [f"edition page online: {p['url']}" for p in after.get("probes", []) if p["exists"] and p["url"] not in was_online]
+
+
+def _new_problems(before: CrawlRecord, after: CrawlRecord) -> list[str]:
+    """A series the crawl skipped, a page that stopped answering, a new warning."""
+    if after["checked"] == before["checked"]:
+        return ["not crawled in this run (the crawl of this series failed, see the job log)"]
+    lines = []
+    if "error" in after and "error" not in before:
+        lines.append(f"page unreadable: {_quoted(after['error'])}")
+    if "warning" in after and after["warning"] != before.get("warning"):
+        lines.append(f"warning: {_quoted(after['warning'])}")
+    return lines + _new_extra_page_errors(before, after)
+
+
+def _new_extra_page_errors(before: CrawlRecord, after: CrawlRecord) -> list[str]:
+    """The call page or the separate dates page stopped answering."""
+    lines = []
+    pages = (
+        ("dates page", after.get("deadlines_url"), before.get("deadlines_url")),
+        ("call page", after.get("call_url"), before.get("call_url")),
+    )
+    for label, page, earlier in pages:
+        if page and "error" in page and not (earlier and "error" in earlier):
+            lines.append(f"{label} unreadable: {page['url']} ({_quoted(page['error'])})")
+    return lines
+
+
 def compare(series: SeriesData, before: CrawlRecord | None, after: CrawlRecord) -> list[str]:
     """The lines to report for one series; empty when nothing new happened.
 
@@ -58,21 +112,8 @@ def compare(series: SeriesData, before: CrawlRecord | None, after: CrawlRecord) 
     """
     if before is None or before.get("url") != after.get("url"):
         return []
-    lines = []
-    changed = after.get("changed_on")
-    if changed and changed != before.get("changed_on"):
-        lines.append("dates on the page changed")
-    known = {c["when"] for c in before.get("candidates", [])} | confirmed_deadlines(series)
-    for c in after.get("candidates", []):
-        if c["when"] not in known:
-            lines.append(f"new date {c['when']} near \"{c['keyword']}\": {_quoted(c['context'])}")
-    was_online = {p["url"] for p in before.get("probes", []) if p["exists"]}
-    for p in after.get("probes", []):
-        if p["exists"] and p["url"] not in was_online:
-            lines.append(f"edition page online: {p['url']}")
-    if "error" in after and "error" not in before:
-        lines.append(f"page unreadable: {_quoted(after['error'])}")
-    return lines
+    lines = ["dates on the page changed"] if _page_changed(before, after) else []
+    return lines + _new_dates(series, before, after) + _new_editions(before, after) + _new_problems(before, after)
 
 
 def findings(reg: RegistryData, before_dir: Path, after_dir: Path) -> list[Finding]:

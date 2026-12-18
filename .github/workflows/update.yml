@@ -34,9 +34,10 @@ jobs:
       - run: poetry run pytest -q
 
   update:
-    # Only main publishes; pull requests stop after the tests.
     needs: test
-    if: github.event_name != 'pull_request'
+    # Only main publishes: pull requests stop after the tests, and a manual run on another
+    # branch would push that branch to main.
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     permissions:
@@ -62,20 +63,10 @@ jobs:
       - run: poetry run edu-venue-radar --root . report --before "$RUNNER_TEMP/crawl-before" --out "$RUNNER_TEMP/report.md"
         if: github.event_name != 'push'
       - run: poetry run edu-venue-radar --root . build
-      - name: commit
-        env:
-          TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          REPO: ${{ github.repository }}
-        run: |
-          git config user.name "edu-venue-radar bot"
-          git config user.email "edu-venue-radar@users.noreply.github.com"
-          git add data docs
-          git diff --cached --quiet && exit 0
-          git commit -m "weekly crawl $(date -u +%F)"
-          git push "https://x-access-token:${TOKEN}@github.com/${REPO}.git" HEAD:main
       # One open issue collects the hints: a new one when none is open, else a comment on it.
       # Closing the issue means everything in it has been checked. Assigning it to the owner
-      # sends the notification even to someone who does not watch the repository.
+      # sends the notification even to someone who does not watch the repository. The step
+      # runs before the commit: if it fails, the old records stay and next week repeats the hints.
       - name: report as issue
         if: github.event_name != 'push'
         env:
@@ -91,3 +82,14 @@ jobs:
           else
             gh issue create --title "Crawl hints to check" --label crawl-report --assignee "$OWNER" --body-file "$RUNNER_TEMP/report.md"
           fi
+      - name: commit
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          git config user.name "edu-venue-radar bot"
+          git config user.email "edu-venue-radar@users.noreply.github.com"
+          git add data docs
+          git diff --cached --quiet && exit 0
+          git -c core.hooksPath=/dev/null commit -m "weekly crawl $(date -u +%F)"
+          git -c core.hooksPath=/dev/null push "https://x-access-token:${TOKEN}@github.com/${REPO}.git" HEAD:main

@@ -1,6 +1,7 @@
 """Command line: crawl pages, report what is new, look up ranks, build the page, roll the registry forward."""
 
 import argparse
+import sys
 from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import date
@@ -51,12 +52,17 @@ def cmd_crawl(args: argparse.Namespace, reg: RegistryData, paths: Paths) -> int:
 
 
 def cmd_report(args: argparse.Namespace, reg: RegistryData, paths: Paths) -> int:
+    if not args.before.is_dir():
+        print(f"--before: {args.before} is not a folder", file=sys.stderr)
+        return 2
     text = report.render(report.findings(reg, args.before, paths.crawl_dir), args.today)
-    if args.out:
-        if text:
-            args.out.write_text(text)
-    else:
+    if not args.out:
         print(text, end="")
+    elif text:
+        args.out.write_text(text)
+    else:
+        # An old report must not pass for this run's.
+        args.out.unlink(missing_ok=True)
     return 0
 
 
