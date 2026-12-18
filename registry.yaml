@@ -68,15 +68,19 @@ series:
       2027:
         url: https://csedu.scitevents.org/
         call_url: https://csedu.scitevents.org/CallForPapers.aspx
-        location: Rome, Italy (unconfirmed)
-        when: April 2027
+        location: Barceló Aran Mantegna Hotel, Rome, Italy
+        start: 2027-04-16
+        end: 2027-04-18
         calls:
           papers:
-            deadline: 2026-11-17
-            note: second round (position/regular papers) 21.12.2026
-          workshops:
+            deadline: 2026-12-21
+            note: "second stage, position and regular papers, notification 15.02.2027; first stage (regular papers) closed 01.12.2026, notification 15.01.2027"
+          workshops-special-sessions:
             deadline: 2026-11-27
-            note: proposals for new workshops, https://csedu.scitevents.org/Workshops.aspx
+            note: proposals for workshops, special sessions, tutorials, demos and panels, https://csedu.scitevents.org/Workshops.aspx
+          abstracts:
+            deadline: 2027-02-16
+            note: abstracts track; papers for workshops and special sessions also 16.02.2027; notification 02.03.2027
 
   - id: educon
     name: EDUCON
@@ -628,3 +632,7 @@ series:
         url: https://issotl.com/
         location: virtual, the first online-only ISSOTL
         when: late October 2027
+        calls:
+          proposals:
+            deadline_hint: 2026-03-30
+            note: "ISSOTL26 call ran 12.02.–30.03.2026 (https://issotl.com/issotl26/call-for-proposals/); posters, 3-hour pre-conference workshops, 90-minute workshops, papers, roundtables, panels, SoTL Studio"
