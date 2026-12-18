@@ -122,14 +122,15 @@ series:
     keywords: [call for contributions, proposal, workshop, deadline]
     editions:
       2027:
-        url: https://eurosotl.org/?p=2140
+        url: https://eurosotl.org/?page_id=2101
+        call_url: https://www.eurosotl2027.co.uk/the-call
         location: University of Westminster, London, UK
-        start: 2027-06-08
+        start: 2027-06-09
         end: 2027-06-11
         calls:
           contributions:
-            deadline_hint: 2024-12-15
-            note: "call for proposals to open in the coming months (announcement 03.03.2026); the 2025 call ran 15.10.–15.12.2024; papers, workshops, PechaKucha, panels; collaborative writing groups 07.06.2027"
+            deadline: 2027-01-07
+            note: "paper presentations (15 min), posters, interactive workshops (1 or 3 hours), innovation labs, staff–student co-creation sessions, SoTL-in-progress, organised sessions (60 min); notification by 01.03.2027; collaborative writing groups 07.06.2027"
 
   - id: iticse
     name: ITiCSE
@@ -217,6 +218,32 @@ series:
             deadline: 2027-06-01
             note: notification 30.06.2027
 
+  - id: informatik
+    name: INFORMATIK
+    full_name: INFORMATIK FESTIVAL, annual conference of the Gesellschaft für Informatik
+    organizer: Gesellschaft für Informatik (GI)
+    kind: German national, general computing; workshops run their own calls, optional GI LNI volume
+    icore: null
+    continent: Europe
+    # languages: https://informatik2027.gi.de/call-for-participation; call in German, no language rule stated; GI LNI takes German and English
+    languages: [de, en]
+    proceedings_languages: [de, en]
+    language_source: inferred
+    topics: [computing-education]
+    url_pattern: https://informatik{year}.gi.de/
+    keywords: [deadline, call for participation, einreichung, benachrichtigt, camera-ready]
+    editions:
+      2027:
+        url: https://informatik2027.gi.de/
+        call_url: https://informatik2027.gi.de/call-for-participation
+        location: HTW Berlin, Germany
+        start: 2027-09-21
+        end: 2027-09-24
+        calls:
+          workshops:
+            deadline: 2027-01-15
+            note: "workshops, tutorials, panels and new session formats; extended from 15.12.2026; notification 29.01.2027; workshop papers from 3 pages via the workshops' own calls, camera-ready 09.07.2027"
+
   - id: uff
     name: University:Future Festival
     full_name: University:Future Festival
@@ -252,16 +279,17 @@ series:
     language_source: inferred
     topics: [digital-education, sotl]
     url_pattern: https://sessionize.com/turn-conference-{yy}
-    keywords: [call for papers, deadline, closes]
+    keywords: [call for papers, call for participation, schließung des calls, deadline, closes]
     editions:
       2027:
-        url: https://sessionize.com/turn-conference-26
-        url_is_fallback: true
-        location: not announced (2026 Bauhaus-Universität Weimar)
-        when: autumn 2027
+        url: https://www.turn-conference.org/
+        location: Philipps-Universität Marburg, Germany
+        start: 2027-09-27
+        end: 2027-09-28
         calls:
           sessions:
-            deadline_hint: 2026-03-01
+            deadline: 2027-03-21
+            note: call for participation published 01.02.2027, feedback end of May 2027
 
   - id: koli
     name: Koli Calling
