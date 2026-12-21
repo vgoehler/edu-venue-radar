@@ -73,8 +73,8 @@ series:
         end: 2027-04-18
         calls:
           papers:
-            deadline: 2026-12-21
-            note: "second stage, position and regular papers, notification 15.02.2027; first stage (regular papers) closed 01.12.2026, notification 15.01.2027"
+            deadline: 2027-01-04
+            note: "second stage, position and regular papers, extended from 21.12.2026, notification 15.02.2027; first stage (regular papers) closed 01.12.2026, notification 15.01.2027"
           workshops-special-sessions:
             deadline: 2026-11-27
             note: proposals for workshops, special sessions, tutorials, demos and panels, https://csedu.scitevents.org/Workshops.aspx
