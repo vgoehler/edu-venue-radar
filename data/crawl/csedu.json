@@ -1,30 +1,41 @@
 {
   "id": "csedu",
-  "edition": 2028,
+  "edition": 2027,
   "url": "https://csedu.scitevents.org/",
-  "checked": "2026-12-18T09:48:50+00:00",
+  "checked": "2026-12-21T13:13:05+00:00",
+  "call_url": {
+    "url": "https://csedu.scitevents.org/CallForPapers.aspx",
+    "status": 200
+  },
   "status": 200,
   "final_url": "https://csedu.scitevents.org/",
   "page_hashes": {
-    "https://csedu.scitevents.org/": "06c6477ea49e812f3c3e55b99b9b34c785b2435fa6c661014e6693b04121f13d",
-    "https://csedu.scitevents.org/CallForPapers.aspx": "8fd420024cd6a170869b6da08c44d742fc07b1b9fccf077f19aac18e928cb805"
+    "https://csedu.scitevents.org/": "05b07deaa1e2665b2fb98e1585e988fd664564cf77751830a11df32b68e0f523",
+    "https://csedu.scitevents.org/CallForPapers.aspx": "de4a675909661d84310072f19bccbd85713b548497a8f84af621f1e026067448"
   },
   "sha256_of": "date-lines-by-page",
-  "changed_on": "2026-12-18T09:48:50+00:00",
+  "changed_on": "2026-12-21T13:13:05+00:00",
   "first_seen": "2026-10-23T10:28:17+00:00",
   "candidates": [
     {
-      "when": "2026-12-21",
+      "when": "2027-01-04",
       "keyword": "paper submission",
-      "context": "Upcoming Submission Deadlines Position/Regular Paper Submission: December 21, 2026 Special Session Paper Submission: February 16, 2027 Workshop Paper Submission: February 16, 2027 Abstracts Track Submission: February 16, 2027 (See Important D"
+      "context": "Upcoming Submission Deadlines Position/Regular Paper Submission Extension: January 4, 2027 Special Session Paper Submission: February 16, 2027 Workshop Paper Submission: February 16, 2027 Abstracts Track Submission: February 16, 2027 (See Important D"
     },
     {
       "when": "2027-02-16",
       "keyword": "paper submission",
-      "context": "Upcoming Submission Deadlines Position/Regular Paper Submission: December 21, 2026 Special Session Paper Submission: February 16, 2027 Workshop Paper Submission: February 16, 2027 Abstracts Track Submission: February 16, 2027 (See Important Dates for more information) CSEDU, the International"
+      "context": "Upcoming Submission Deadlines Position/Regular Paper Submission Extension: January 4, 2027 Special Session Paper Submission: February 16, 2027 Workshop Paper Submission: February 16, 2027 Abstracts Track Submission: February 16, 2027 (See Important Dates for more information) CSEDU, the International"
     }
   ],
   "language_hints": [
+    {
+      "kind": "statement",
+      "phrase": "submit a paper in English",
+      "languages": [
+        "en"
+      ]
+    },
     {
       "kind": "publisher",
       "phrase": "SCITEPRESS",
