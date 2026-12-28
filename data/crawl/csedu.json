@@ -2,7 +2,7 @@
   "id": "csedu",
   "edition": 2027,
   "url": "https://csedu.scitevents.org/",
-  "checked": "2026-12-21T13:13:05+00:00",
+  "checked": "2026-12-28T14:32:06+00:00",
   "call_url": {
     "url": "https://csedu.scitevents.org/CallForPapers.aspx",
     "status": 200
@@ -10,11 +10,11 @@
   "status": 200,
   "final_url": "https://csedu.scitevents.org/",
   "page_hashes": {
-    "https://csedu.scitevents.org/": "05b07deaa1e2665b2fb98e1585e988fd664564cf77751830a11df32b68e0f523",
+    "https://csedu.scitevents.org/": "ce4e8f5cfb638176a1b735bccbbac0900dee5ba7e078fbab424f19c9785aab43",
     "https://csedu.scitevents.org/CallForPapers.aspx": "de4a675909661d84310072f19bccbd85713b548497a8f84af621f1e026067448"
   },
   "sha256_of": "date-lines-by-page",
-  "changed_on": "2026-12-21T13:13:05+00:00",
+  "changed_on": "2026-12-28T14:32:06+00:00",
   "first_seen": "2026-10-23T10:28:17+00:00",
   "candidates": [
     {
